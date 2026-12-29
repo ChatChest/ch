@@ -22,7 +22,7 @@ a{color:inherit;text-underline-offset:4px}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
 header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
-.ch{font-weight:700;font-size:30px;line-height:1;text-decoration:none}
+.ch{display:inline-flex;align-items:center;min-height:44px;color:light-dark(#3b2a2a,#f6e7c8);--mt:light-dark(#1f6f78,#3f9aa3)}.ch svg{display:block;height:40px;width:auto}footer .ch{color:#f6e7c8;--mt:#3f9aa3}
 nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 .lead{display:grid;gap:14px 48px;padding-block:clamp(20px,3.5vw,44px)}
 @media(min-width:860px){.lead{grid-template-columns:auto minmax(0,1fr);align-items:end}.lead p{justify-self:end}}
@@ -116,7 +116,7 @@ pre{padding-inline:18px}pre span.w{animation:tec .5s steps(18) backwards;animati
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cal" overflow="visible" style="overflow:visible" viewBox="0 0 100 100"><path d="M18 40V34A12 12 0 0 1 30 22H60A12 12 0 0 1 72 34V40ZM18 44H72V80H18Z" fill="#3b2a2a"/><path d="M33 15V29M57 15V29" stroke="var(--f)" stroke-width="9"/><path d="M33 15V28M57 15V28" stroke="#3b2a2a" stroke-width="4.5" stroke-linecap="round"/><g fill="#f6e7c8"><circle cx="28" cy="54" r="3"/><circle cx="40" cy="54" r="3"/><circle cx="28" cy="66" r="3"/></g><path d="M38 92C34 58 58 36 92 36C94 70 72 94 38 92Z" fill="#f6e7c8"/><path d="M42 88C39 61 60 40 88 40Z" fill="#1f6f78"/><path d="M42 88C70 90 90 69 88 40Z" fill="#f2a93b"/><path d="M42 88C64 85 85 64 88 40Z" fill="#e8662e"/><path d="M30 100 88 40" stroke="#f6e7c8" stroke-width="3"/></symbol></svg>
 
-<header><div class="in"><a class="ch" href="#inicio" aria-label="CH, inicio">CH</a>
+<header><div class="in"><a class="ch" href="#inicio" aria-label="CH, inicio"><svg viewBox="54 141 404 230" aria-hidden="true"><path d="M214.0 141.0H154.0A100 100 0 0 0 54.0 241.0V249.0H116.0V241.0A38 38 0 0 1 154.0 203.0H214.0Z" fill="#F2A93B"/><path d="M214.0 371.0H154.0A100 100 0 0 1 54.0 271.0V263.0H116.0V271.0A38 38 0 0 0 154.0 309.0H214.0Z" fill="#E8662E"/><path d="M228.0 141.0H290.0V218.0H396.0V141.0H458.0V249.0H228.0Z" fill="var(--mt,#1f6f78)"/><path d="M228.0 371.0H290.0V294.0H396.0V371.0H458.0V263.0H228.0Z" fill="currentColor"/></svg></a>
 <nav aria-label="Secciones"><a href="#chatchest">ChatChest</a><a href="#plumier">Plumier</a><a href="#kadendron">KaDendron</a><a href="#temarco">TeMarco</a><a href="#datos">Tus datos</a></nav></div></header>
 
 <main id="inicio">
@@ -183,7 +183,7 @@ pre{padding-inline:18px}pre span.w{animation:tec .5s steps(18) backwards;animati
 <div><dt>TeMarco</dt><dd>No recoge datos personales ni usa publicidad o estadísticas. El permiso de OneDrive es solo de lectura, y las fotos van directamente de Microsoft a tu televisor.</dd><dd><a href="https://chatchest.github.io/TeMarco/politica-privacidad.html">Política de privacidad</a></dd></div>
 </dl></div></div></section>
 </main><div id="monton" aria-hidden="true"></div>
-<footer><div class="in"><a class="ch" href="#inicio" aria-label="CH, volver al inicio">CH</a><p>WhatsApp, Google Drive, OneDrive, Dropbox, Internxt y LG son marcas de sus respectivos propietarios. Las aplicaciones de CH no están afiliadas a ellos ni respaldadas por ellos.</p><p>Contacto: <a href="mailto:chatchest.app@gmail.com">chatchest.app@gmail.com</a></p></div></footer>
+<footer><div class="in"><a class="ch" href="#inicio" aria-label="CH, volver al inicio"><svg viewBox="54 141 404 230" aria-hidden="true"><path d="M214.0 141.0H154.0A100 100 0 0 0 54.0 241.0V249.0H116.0V241.0A38 38 0 0 1 154.0 203.0H214.0Z" fill="#F2A93B"/><path d="M214.0 371.0H154.0A100 100 0 0 1 54.0 271.0V263.0H116.0V271.0A38 38 0 0 0 154.0 309.0H214.0Z" fill="#E8662E"/><path d="M228.0 141.0H290.0V218.0H396.0V141.0H458.0V249.0H228.0Z" fill="var(--mt,#1f6f78)"/><path d="M228.0 371.0H290.0V294.0H396.0V371.0H458.0V263.0H228.0Z" fill="currentColor"/></svg></a><p>WhatsApp, Google Drive, OneDrive, Dropbox, Internxt y LG son marcas de sus respectivos propietarios. Las aplicaciones de CH no están afiliadas a ellos ni respaldadas por ellos.</p><p>Contacto: <a href="mailto:chatchest.app@gmail.com">chatchest.app@gmail.com</a></p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),R=document.documentElement,calma=matchMedia('(prefers-reduced-motion:reduce)');
 const grupo=(id,ops,ini,f)=>{const g=$(id);ops.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',i===ini);b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));f(i)};g.append(b)})};
