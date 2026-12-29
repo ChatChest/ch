@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Portada de CH</title>
+<meta name="claude:search" content="Portada web interactiva de CH con sus cuatro aplicaciones: ChatChest, que ordena las fotos de WhatsApp por chats; Plumier, editor de texto y código; KaDendron, calendario de cuidado de plantas; y TeMarco, marco de fotos para televisores LG. Explica qué hace cada una, qué pasa con los datos y enlaza a sus páginas. Estilo Bauhaus, con dibujos geométricos animados y pequeñas demostraciones que se pueden tocar, en crema, amarillo, verde azulado, naranja y azul.">
+<meta name="description" content="CH hace cuatro aplicaciones: ChatChest, Plumier y KaDendron para Android, y TeMarco para televisores LG.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icono-ch.svg">
+<style>
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(jost-400.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(jost-500.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:700;font-display:swap;src:url(jost-700.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171412);--ink:light-dark(#151515,#f4ecdc);--linea:light-dark(#151515,#6d6156);
+--negro:#151515;--crema:#eee6d5;--sol:#f2b705;--mar:#0f6270;--teja:#ee7440;--azul:#1d4a96}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Jost,"Century Gothic",Futura,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-weight:700;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);max-width:17ch}h2{font-size:clamp(34px,5vw,50px)}h3{font-size:22px}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+.ch{font-weight:700;font-size:30px;line-height:1;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.lead{display:grid;gap:14px 48px;padding-block:clamp(20px,3.5vw,44px)}
+@media(min-width:860px){.lead{grid-template-columns:auto minmax(0,1fr);align-items:end}.lead p{justify-self:end}}
+.lead p{max-width:46ch}
+.trio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.trio a{display:block;height:clamp(260px,34vw,480px);color:var(--negro);position:relative;overflow:hidden;text-decoration:none}
+.trio a:nth-child(2n){color:#fff}@media(max-width:700px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}.trio a{height:52vw}}
+.trio svg{display:block;width:100%;height:100%;transition:scale .35s}.trio a:hover svg{scale:1.04}
+.trio b{position:absolute;z-index:1;left:clamp(10px,2vw,28px);top:clamp(10px,1.6vw,22px);font-size:clamp(17px,2.6vw,30px);line-height:1.1}
+.trio a:focus-visible{outline-offset:-6px}
+.app{color:var(--negro);padding-block:clamp(44px,7vw,92px)}
+.app .in{display:grid;gap:36px clamp(32px,6vw,88px);align-items:center}
+@media(min-width:900px){.app .in{grid-template-columns:repeat(2,minmax(0,1fr))}.app.inv .txt{order:2}}
+.txt{display:grid;gap:18px;justify-items:start}.txt>p{max-width:52ch}
+.marca{display:flex;align-items:center;gap:18px}.marca img,.marca svg{width:72px;height:72px;border-radius:16px;flex:none;display:block}
+.que{display:grid;gap:9px}.que li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:14px}.que li::before{content:"";width:12px;height:12px;margin-top:8px;background:currentColor;border-radius:var(--r,0)}
+.ir{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;background:var(--negro);color:#fff;font-weight:500;text-decoration:none}
+.ir:hover{text-decoration:underline}
+.p-chatchest>.app{background:var(--sol)}.p-plumier>.app{background:var(--mar);color:#fff}.p-plumier .ir,.p-temarco .ir{background:#fff;color:#0b2f51}.p-temarco>.app{background:var(--azul);color:#fff}.p-kadendron>.app{background:var(--teja)}
+.p-kadendron .que{--r:50% 0}.p-plumier .que{--r:50%}
+figure{margin:0;display:grid;gap:12px}figcaption{font-size:15px}
+.hoja{background:var(--crema);color:var(--negro);padding:clamp(16px,2.6vw,28px)}
+.ruta{font-weight:500;padding-bottom:14px;border-bottom:3px solid var(--negro)}
+.carp li{padding:16px 0;border-bottom:1px solid #15151540;display:grid;gap:10px}.carp li:last-child{border:0;padding-bottom:0}
+.carp button{font-size:15px;min-height:40px;padding:6px 10px}.carp span{align-items:center;display:flex;justify-content:space-between;gap:12px;font-weight:500}.carp small{font-size:15px;font-weight:400}
+.fotos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.fotos svg{width:100%;aspect-ratio:1;display:block}
+.edi{background:#0a3a44;color:#eaf5f6}.edi .barra{display:flex;justify-content:space-between;gap:12px;padding:12px 18px;background:#072c34;font-weight:500}.edi small{font-size:15px;font-weight:400}
+.edi .cu{display:grid;grid-template-columns:minmax(0,1fr) auto}
+pre{margin:0;padding:18px;overflow-x:auto;font:14.5px/1.75 ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace}
+pre i{font-style:normal;color:#8bb3ba}pre b{font-weight:400;color:#ffc94d}pre em{font-style:normal;color:#9be3c4}pre u{text-decoration:none;color:#ffab87}
+.arb{background:#fff;color:#0b4651;padding:16px 22px 16px 18px;font-size:16px;line-height:1.75}.arb ul ul{padding-left:16px;border-left:2px solid #0f627055}.arb mark{background:var(--sol);color:var(--negro);padding:0 6px}
+@media(max-width:700px){#pausa{position:static!important;grid-column:1/-1;border:0}}
+@media(max-width:520px){nav{gap:0 18px;font-size:16px}nav a:last-child{display:none}.edi .cu{grid-template-columns:minmax(0,1fr)}}
+.mes{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:14px;text-align:center}
+.mes span{aspect-ratio:1/.86;display:grid;place-content:center;justify-items:center;gap:4px;background:#fff;font-size:16px;line-height:1}
+.mes .d{background:none;aspect-ratio:auto;padding:4px;font-weight:500;font-size:15px}.mes .v{background:none}
+.mes .hoy{background:#3b2a2a;color:#fff;font-weight:700}
+.mes em{height:9px;display:flex;gap:3px}.mes em i{width:9px;height:9px;border-radius:50% 0;background:var(--c)}
+.tar{margin-top:16px;display:grid}.tar li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-top:1px solid #15151540}.tar i{width:16px;height:16px;border-radius:50% 0;background:var(--c)}
+.tele{background:#141218;padding:10px;color:#fff}.tele img{display:block;width:100%;height:auto}.tele+.tele{margin-top:14px}
+.datos{padding-block:clamp(44px,7vw,92px)}.datos h2{max-width:20ch}
+.datos dl{margin-top:32px;border-top:3px solid var(--linea)}
+.datos dl div{display:grid;gap:4px 40px;padding:20px 0;border-bottom:1px solid var(--linea)}
+@media(min-width:760px){.datos dl div{grid-template-columns:200px minmax(0,1fr) 220px}}
+dt{font-weight:700;font-size:22px;line-height:1.25}dd{max-width:62ch}
+footer{background:var(--negro);color:var(--crema);padding-block:36px 44px}
+footer .in{display:grid;gap:18px 48px}@media(min-width:860px){footer .in{grid-template-columns:auto minmax(0,1fr) auto;align-items:start}}
+footer p{max-width:60ch;font-size:16px}footer a{overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:20;background:var(--bg)}
+header::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--sol) 25%,var(--mar) 0 50%,var(--teja) 0 75%,var(--azul) 0);transform-origin:0 0;transform:scaleX(var(--av,0))}
+html{scroll-padding-top:var(--cab,77px)}
+nav a{text-decoration-thickness:2px;text-decoration-color:transparent;transition:text-decoration-color .2s}nav a:hover,nav a[aria-current]{text-decoration-color:currentColor}
+button{font:500 16px/1.2 Jost,"Century Gothic",sans-serif;color:inherit;background:none;border:2px solid currentColor;border-radius:0;min-height:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--negro);border-color:var(--negro);color:#fff}
+.ops{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.trio{position:relative}#pausa{position:absolute;right:12px;bottom:12px;z-index:2;background:#fff;color:var(--negro);border-color:#fff}
+.trio svg *{transform-box:view-box}
+.f1,.f2,.f3{animation:cae 6s cubic-bezier(.5,0,.8,.6) infinite backwards}.f2{animation-delay:.7s}.f3{animation-delay:1.4s}
+@keyframes cae{0%{transform:translateY(-150px)}22%,100%{transform:translateY(165px)}}
+.ola{animation:ola 7s ease-in-out infinite}.o2{animation-delay:-1.2s}.o3{animation-delay:-2.4s}@keyframes ola{0%,100%{transform:none}50%{transform:translate(-16px,14px)}}
+.lap{animation:lap 8s ease-in-out infinite}.l2{animation-delay:.5s}.l3{animation-delay:1s}@keyframes lap{0%,45%,100%{transform:none}60%,70%{transform:translateX(230px)}85%{transform:translateX(-14px)}}
+.hj{transform-origin:38px 92px;animation:hj 5s ease-in-out infinite}@keyframes hj{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+.dia circle{animation:dia 5s steps(1) infinite}.dia circle:nth-child(2){animation-delay:.6s}.dia circle:nth-child(3){animation-delay:1.2s}@keyframes dia{0%,100%{fill:#f6e7c8}30%{fill:#f2a93b}70%{fill:#f6e7c8}}
+.sol{animation:sol 9s ease-in-out infinite}@keyframes sol{0%,100%{transform:none}50%{transform:translateY(44px)}}
+.cie{animation:cie 9s ease-in-out infinite}@keyframes cie{0%,100%{fill:#ee7440}50%{fill:#46325f}}
+.quieto .trio svg *{animation-play-state:paused}
+.fotos svg.n{animation:pop .45s cubic-bezier(.3,1.5,.5,1) backwards;animation-delay:calc(var(--i)*70ms)}@keyframes pop{from{transform:translateY(-34px) scale(.3);opacity:0}}
+.fotos{min-height:40px}.nota{min-height:1.5em;font-weight:500;padding-top:12px}
+pre span{display:block;margin-inline:-18px;padding-inline:18px;transition:background .25s}pre span.on{background:#f2b70540;box-shadow:inset 5px 0 var(--sol)}
+pre{padding-inline:18px}pre span.w{animation:tec .5s steps(18) backwards;animation-delay:calc(var(--i)*130ms)}@keyframes tec{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.arb{padding:14px 14px 14px 10px}.arb button{border:0;min-height:32px;padding:3px 8px;font-size:16px;font-weight:400;display:block;width:100%;text-align:start}.arb button:hover{background:#0f627022}.arb button[aria-pressed=true]{background:var(--sol);color:var(--negro)}
+.arb strong{padding-left:8px}.arb ul ul{margin-left:12px;padding-left:4px}
+.mes button{border:0;padding:0;min-height:0;aspect-ratio:1/.86;display:grid;place-content:center;justify-items:center;gap:4px;background:#fff;color:inherit;font-weight:400;font-size:16px;line-height:1;transition:background .2s}
+.mes button:hover{background:#f6cfa9}.mes button[aria-pressed=true]{background:#3b2a2a;color:#fff;font-weight:700}
+.mes button[aria-pressed=true] i{background:#f6e7c8}
+.mes em i{animation:brota .35s backwards}@keyframes brota{from{transform:scale(0)}}
+.tar{min-height:118px;align-content:start}.tar li{grid-template-columns:16px minmax(0,1fr) auto}.tar li.ok span{text-decoration:line-through;opacity:.7}.tar .na{display:block}
+.lluvia{margin-top:14px;padding-top:14px;border-top:3px solid var(--negro)}.lluvia>span{flex-basis:100%;font-weight:500}
+.tv{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}.tv>svg,.tv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s,transform .9s}
+.tv>.ve{opacity:1}.tv.des>*{transform:translateX(100%);opacity:1}.tv.des>.ve{transform:none}.tv.des>.sale{transform:translateX(-100%)}.tv.des>:not(.ve):not(.sale){transition:none}
+.tv>time{position:absolute;right:5%;bottom:6%;text-align:right;font:500 clamp(28px,4vw,46px)/1 Jost,sans-serif;text-shadow:0 1px 8px #000a;opacity:1!important;transform:none!important}.tv time small{display:block;font-size:15px;line-height:1.4}.tv time[hidden]{display:none}
+.p-temarco .ops{margin:14px 0}.p-temarco button[aria-pressed=true]{background:var(--sol);border-color:var(--sol);color:var(--negro)}
+.pag{display:grid;grid-template-columns:minmax(0,1fr);min-height:calc(100svh - var(--cab,77px));background:var(--bg);position:relative}.app{align-content:center;display:grid}.app>.in{width:100%}
+.port{grid-template-rows:auto 1fr}.port>.lead{width:100%}.port .trio a{height:auto;min-height:clamp(240px,30vw,480px)}.port .trio svg{position:absolute;inset:0}
+@media(max-width:700px){.port .trio{grid-template-rows:1fr 1fr auto}.port .trio a{min-height:48vw}}
+@media screen{.pasa .pag{position:sticky;top:calc(100dvh - var(--h));}.pasa .pag+.anc+.pag{box-shadow:0 -6px 28px #0007}.pasa #monton{display:block}.pasa header::after{display:none}.pasa .app,.pasa .datos{padding-top:calc(clamp(44px,7vw,92px) + var(--n)*var(--e))}}
+:root{--e:9px}@media(max-width:700px){:root{--e:6px}}
+#monton{display:none;position:fixed;left:0;right:0;top:var(--cab);z-index:14;pointer-events:none}#monton i{position:absolute;left:0;right:0;height:var(--e);box-shadow:inset 0 -1px #0004,0 2px 5px #0003}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#pausa{display:none}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cal" overflow="visible" style="overflow:visible" viewBox="0 0 100 100"><path d="M18 40V34A12 12 0 0 1 30 22H60A12 12 0 0 1 72 34V40ZM18 44H72V80H18Z" fill="#3b2a2a"/><path d="M33 15V29M57 15V29" stroke="var(--f)" stroke-width="9"/><path d="M33 15V28M57 15V28" stroke="#3b2a2a" stroke-width="4.5" stroke-linecap="round"/><g fill="#f6e7c8"><circle cx="28" cy="54" r="3"/><circle cx="40" cy="54" r="3"/><circle cx="28" cy="66" r="3"/></g><path d="M38 92C34 58 58 36 92 36C94 70 72 94 38 92Z" fill="#f6e7c8"/><path d="M42 88C39 61 60 40 88 40Z" fill="#1f6f78"/><path d="M42 88C70 90 90 69 88 40Z" fill="#f2a93b"/><path d="M42 88C64 85 85 64 88 40Z" fill="#e8662e"/><path d="M30 100 88 40" stroke="#f6e7c8" stroke-width="3"/></symbol></svg>
+
+<header><div class="in"><a class="ch" href="#inicio" aria-label="CH, inicio">CH</a>
+<nav aria-label="Secciones"><a href="#chatchest">ChatChest</a><a href="#plumier">Plumier</a><a href="#kadendron">KaDendron</a><a href="#temarco">TeMarco</a><a href="#datos">Tus datos</a></nav></div></header>
+
+<main id="inicio">
+<div class="pag port"><div class="in lead"><h1>CH hace cuatro aplicaciones</h1>
+<p>Tres son para Android: ordenan las fotos de tus chats, editan textos y código, y te dicen qué planta toca regar hoy. La cuarta convierte un televisor LG en un marco de fotos.</p></div>
+<div class="trio">
+<a href="#chatchest" style="background:#f6e7c8"><b>ChatChest</b><svg viewBox="60 0 420 572" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g transform="translate(-10 60) scale(1.500)"><path class="f1" d="M120 0h34v34h-34z" fill="#1f6f78"/><path class="f2" d="M170 0h34v34h-34z" fill="#e8662e"/><path class="f3" d="M220 0h34v34h-34z" fill="#1d4a96"/></g><path d="M104 460V172A76 76 0 0 1 180 96H480V460Z" fill="#3b2a2a"/><path d="M90 177H480V195H90Z" fill="#f6e7c8"/><g transform="translate(178 262) scale(1.25) translate(-186 -229.5)"><circle cx="186" cy="210" r="25" fill="#f6e7c8"/><path d="M178 224H194L201 274H171Z" fill="#f6e7c8"/></g><g transform="translate(0 0)"><g class="ola o1"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#f2a93b"/></g></g><g transform="translate(48 48)"><g class="ola o2"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#e8662e"/></g></g><g transform="translate(96 96)"><g class="ola o3"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#1f6f78"/></g></g></svg></a>
+<a href="#plumier" style="background:var(--mar)"><b>Plumier</b><svg viewBox="60 -60 420 572" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M84 416V172A76 76 0 0 1 160 96H560V416Z" fill="#3b2a2a"/><g class="lap l1"><path d="M124 170 186 140V200Z" fill="#f6e7c8"/><path d="M124 170 148 158.400V181.600Z" fill="#f2a93b"/><path d="M186 140H560V200H186Z" fill="#f2a93b"/></g><g class="lap l2"><path d="M204 256 266 226V286Z" fill="#f6e7c8"/><path d="M204 256 228 244.400V267.600Z" fill="#e8662e"/><path d="M266 226H560V286H266Z" fill="#e8662e"/></g><g class="lap l3"><path d="M124 342 186 312V372Z" fill="#f6e7c8"/><path d="M124 342 148 330.400V353.600Z" fill="#1f6f78"/><path d="M186 312H560V372H186Z" fill="#1f6f78"/></g></svg></a>
+<a href="#kadendron" style="background:var(--teja)"><b>KaDendron</b><svg viewBox="0 0 120 118" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="--f:#ee7440"><g transform="translate(4 4)"><path d="M18 40V34A12 12 0 0 1 30 22H60A12 12 0 0 1 72 34V40ZM18 44H72V80H18Z" fill="#3b2a2a"/><path d="M33 15V29M57 15V29" stroke="var(--f)" stroke-width="9"/><path d="M33 15V28M57 15V28" stroke="#3b2a2a" stroke-width="4.5" stroke-linecap="round"/><g class="dia" fill="#f6e7c8"><circle cx="28" cy="54" r="3"/><circle cx="40" cy="54" r="3"/><circle cx="28" cy="66" r="3"/></g><g class="hj"><path d="M38 92C34 58 58 36 92 36C94 70 72 94 38 92Z" fill="#f6e7c8"/><path d="M42 88C39 61 60 40 88 40Z" fill="#1f6f78"/><path d="M42 88C70 90 90 69 88 40Z" fill="#f2a93b"/><path d="M42 88C64 85 85 64 88 40Z" fill="#e8662e"/><path d="M30 100 88 40" stroke="#f6e7c8" stroke-width="3"/></g></g></svg></a>
+<a href="#temarco" style="background:var(--azul)"><b>TeMarco</b><svg viewBox="-30 -50 460 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="292" cy="146" r="86" fill="#f2b705"/><path d="M40 140H360V336H40Z" fill="#141218"/><path class="cie" d="M52 152H348V324H52Z" fill="#ee7440"/><circle class="sol" cx="236" cy="236" r="40" fill="#eee6d5"/><path d="M52 262 122 196 196 262Z" fill="#3b2a2a"/><path d="M52 262H348V324H52Z" fill="#0f6270"/><path d="M212 262H260L300 324H172Z" fill="#eee6d5"/><path d="M118 336H142L118 374H94ZM258 336H282L306 374H282Z" fill="#141218"/></svg></a>
+<button id="pausa" type="button" aria-pressed="false">Pausar</button></div></div>
+
+<div id="chatchest" class="anc"></div><section class="pag p-chatchest"><div class="app"><div class="in"><div class="txt">
+<div class="marca"><img src="icono-chatchest.svg" alt=""><h2>ChatChest</h2></div>
+<p>Guarda las fotos y vídeos de cada chat de WhatsApp en una carpeta con el nombre del chat, en tu propia nube o en el móvil.</p>
+<ul class="que"><li>Exportas el chat desde WhatsApp, lo compartes con ChatChest, eliges destino y subes.</li>
+<li>Funciona con OneDrive, Google Drive, Dropbox e Internxt Drive.</li>
+<li>Lo que ya está subido no se repite, así que puedes volver a exportar el mismo chat.</li>
+<li>También sube álbumes del móvil, y si quieres los audios .mp3 y los PDF.</li></ul>
+<a class="ir" href="https://chatchest.github.io/">Ir a la página de ChatChest</a></div>
+<figure><div class="hoja"><p class="ruta" id="ruta">OneDrive / WhatsApp por chats</p><ul class="carp" id="carp"></ul><p class="nota" id="nota" role="status"></p></div>
+<div class="ops" id="dest" role="group" aria-label="Destino"></div><figcaption>Elige un destino o vuelve a exportar un chat. Los chats son un ejemplo.</figcaption></figure>
+</div></div></section>
+
+<div id="plumier" class="anc"></div><section class="pag p-plumier"><div class="app inv"><div class="in"><div class="txt">
+<div class="marca"><img src="icono-plumier.svg" alt=""><h2>Plumier</h2></div>
+<p>Un editor de texto y código pequeño y rápido, para escribir notas y retocar archivos desde el móvil.</p>
+<ul class="que"><li>Colorea HTML, XML, PHP, CSS, JavaScript, JSON, Python y SQL.</li>
+<li>Muestra la estructura del archivo en un árbol y te lleva a la línea que toques.</li>
+<li>Busca y reemplaza, también con expresiones regulares.</li>
+<li>Abre archivos de hasta 10 MB en 19 codificaciones y guarda un borrador automático.</li></ul>
+<a class="ir" href="https://chatchest.github.io/plumier/">Ir a la página de Plumier</a></div>
+<figure><div class="edi"><div class="barra"><span id="arch">receta.html</span><small>UTF-8</small></div><div class="cu"><pre id="cod" tabindex="0" aria-label="Código de ejemplo"></pre><div class="arb"><strong>Estructura</strong><div id="arb"></div></div></div></div><div class="ops" id="leng" role="group" aria-label="Archivo de ejemplo"></div><figcaption>Cambia de archivo y toca un elemento del árbol para ir a su línea.</figcaption></figure>
+</div></div></section>
+
+<div id="kadendron" class="anc"></div><section class="pag p-kadendron"><div class="app"><div class="in"><div class="txt">
+<div class="marca"><svg viewBox="0 0 100 100" aria-hidden="true" style="--f:#f6e7c8;background:#f6e7c8"><use href="#cal"/></svg><h2>KaDendron</h2></div>
+<p>Un calendario para cuidar tus plantas. Cada una tiene su ficha, y la aplicación calcula cuándo le toca agua.</p>
+<ul class="que"><li>Fuera, el riego se ajusta a la lluvia, la humedad y la temperatura de tu municipio.</li>
+<li>Dentro, cuenta el clima de cada estancia y la luz de la estación.</li>
+<li>Programa abonos, podas, trasplantes y tratamientos, y guarda el historial.</li>
+<li>Anota plagas y enfermedades, y ayuda a identificar la especie a partir de una foto.</li></ul>
+<p><strong>En preparación.</strong> Todavía no tiene página propia.</p></div>
+<figure><div class="hoja"><p class="ruta">Abril de 2027</p><div class="mes" id="mes"></div><ul class="tar" id="tar" aria-live="polite"></ul><div class="ops lluvia" id="llu" role="group" aria-label="Lluvia del día 15"><span>¿Y si el día 15 llueve?</span></div></div><figcaption>Toca un día para ver sus cuidados, o haz que llueva y mira cómo cambia el riego de la hortensia. Ejemplo simplificado.</figcaption></figure>
+</div></div></section>
+
+<div id="temarco" class="anc"></div><section class="pag p-temarco"><div class="app inv"><div class="in"><div class="txt">
+<div class="marca"><img src="icono-temarco.png" alt=""><h2>TeMarco</h2></div>
+<p>Convierte tu televisor LG en un marco de fotos, con tus imágenes de OneDrive o de una dirección de Internet.</p>
+<ul class="que"><li>Conectas OneDrive escaneando un código QR con el móvil, sin escribir contraseñas con el mando.</li>
+<li>Marcas fotos favoritas o enlazas un álbum entero, y lo que añadas al álbum aparece solo en la tele.</li>
+<li>Eliges cada cuánto cambian las fotos, la transición y si se ve el reloj.</li>
+<li>Funciona en televisores con webOS TV 5.0 o posterior, de 2020 en adelante.</li></ul>
+<p><strong>Próximamente en la LG Content Store.</strong> Gratis y sin anuncios.</p>
+<a class="ir" href="https://chatchest.github.io/TeMarco/">Ir a la página de TeMarco</a></div>
+<figure><div><div class="tele"><div class="tv" id="tv"><img class="ve" src="temarco-foto.jpg" alt="Un embarcadero al atardecer"><time id="reloj"></time></div></div>
+<div class="ops" id="tvop"><button type="button" id="tvplay" aria-pressed="false">Pausar</button><button type="button" id="tvsig">Siguiente</button><button type="button" id="tvdes" aria-pressed="false">Deslizar</button><button type="button" id="tvrel" aria-pressed="true">Reloj</button></div><div class="tele"><img src="temarco-inicio.jpg" width="960" height="540" alt="Pantalla de inicio de TeMarco con OneDrive, Internet, Favoritas, Protector de pantalla y Ajustes"></div></div><figcaption>Una demostración del marco de fotos y, debajo, la pantalla de inicio real.</figcaption></figure>
+</div></div></section>
+
+<div id="datos" class="anc"></div><section class="pag p-datos"><div class="datos"><div class="in"><h2>Qué pasa con tus datos en cada una</h2><dl>
+<div><dt>ChatChest</dt><dd>Las fotos van directamente de tu móvil a tu nube. No tiene servidores, publicidad ni analíticas, y en Google Drive solo ve los archivos que ella misma crea.</dd><dd><a href="https://chatchest.github.io/privacidad.html">Política de privacidad</a></dd></div>
+<div><dt>Plumier</dt><dd>No pide permisos ni se conecta a internet, y no lleva publicidad ni analíticas. Tus textos no salen del móvil si tú no los compartes.</dd><dd><a href="https://chatchest.github.io/plumier/privacidad.html">Política de privacidad</a></dd></div>
+<div><dt>KaDendron</dt><dd>Las fichas y las fotos se guardan en tu teléfono, con copia de seguridad cuando la pidas. Para conocer el clima consulta Open-Meteo con el nombre de tu municipio, y la búsqueda de cuidados y la identificación por foto pasan por Claude cuando tú las pides.</dd><dd>Política en preparación</dd></div>
+<div><dt>TeMarco</dt><dd>No recoge datos personales ni usa publicidad o estadísticas. El permiso de OneDrive es solo de lectura, y las fotos van directamente de Microsoft a tu televisor.</dd><dd><a href="https://chatchest.github.io/TeMarco/politica-privacidad.html">Política de privacidad</a></dd></div>
+</dl></div></div></section>
+</main><div id="monton" aria-hidden="true"></div>
+<footer><div class="in"><a class="ch" href="#inicio" aria-label="CH, volver al inicio">CH</a><p>WhatsApp, Google Drive, OneDrive, Dropbox, Internxt y LG son marcas de sus respectivos propietarios. Las aplicaciones de CH no están afiliadas a ellos ni respaldadas por ellos.</p><p>Contacto: <a href="mailto:chatchest.app@gmail.com">chatchest.app@gmail.com</a></p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),R=document.documentElement,calma=matchMedia('(prefers-reduced-motion:reduce)');
+const grupo=(id,ops,ini,f)=>{const g=$(id);ops.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',i===ini);b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));f(i)};g.append(b)})};
+
+// Cabecera: avance de lectura y sección actual
+const secs=[...document.querySelectorAll('.anc')],nav=[...document.querySelectorAll('nav a')];
+const avance=()=>{const m=R.scrollHeight-innerHeight;R.style.setProperty('--av',m>0?Math.min(1,scrollY/m):0);
+ const a=secs.filter(x=>x.getBoundingClientRect().top<innerHeight*.4).pop();nav.forEach(n=>{if(a&&n.hash==='#'+a.id)n.setAttribute('aria-current','true');else n.removeAttribute('aria-current')})};
+addEventListener('scroll',avance,{passive:true});addEventListener('resize',avance);avance();
+$('pausa').onclick=e=>{const q=R.classList.toggle('quieto');e.currentTarget.textContent=q?'Reanudar':'Pausar';e.currentTarget.setAttribute('aria-pressed',q)};
+
+// ChatChest: carpetas por chat
+const C=['#1f4e9c','#d9261c','#f2b705','#0f6270','#151515','#ee7440'];
+const foto=(n,nueva,i)=>{const a=C[n%6],b=C[(n*5+2)%6],c=b===a?'#fff':b;return `<svg viewBox="0 0 40 40" aria-hidden="true"${nueva?` class="n" style="--i:${i}"`:''}><path d="M0 0H40V40H0Z" fill="${a}"/>${['<circle cx="27" cy="14" r="8" fill="#eee6d5"/><path d="M0 40 14 18 30 40Z" fill="'+c+'"/>','<circle cx="20" cy="16" r="8" fill="#eee6d5"/><path d="M4 40a16 14 0 0 1 32 0Z" fill="'+c+'"/>','<path d="M0 26H40V40H0Z" fill="'+c+'"/><path d="M8 26A12 12 0 0 1 32 26Z" fill="#eee6d5"/>'][n%3]}</svg>`};
+const chats=[{t:'Familia',n:214,k:5},{t:'Viaje a Lisboa',n:86,k:12},{t:'Equipo de pádel',n:41,k:18}];
+const carpetas=(cual,cuantas)=>{$('carp').innerHTML=chats.map((c,j)=>`<li><span>${c.t}<small>${c.n} fotos y vídeos</small></span><div class="fotos">${[0,1,2,3,4,5].map(i=>foto(c.k-i,(cual===j||cual===-1)&&i<cuantas,i)).join('')}</div><div><button type="button" data-j="${j}">Exportar otra vez</button></div></li>`).join('')};
+$('carp').onclick=e=>{const b=e.target.closest('button');if(!b)return;const j=+b.dataset.j,c=chats[j],m=1+Math.floor(Math.random()*3),ya=c.n;c.n+=m;c.k+=m;carpetas(j,m);
+ $('nota').textContent=`${c.t}: ${m} ${m===1?'archivo nuevo':'archivos nuevos'}. Los ${ya} de antes no se repiten.`;$('carp').querySelectorAll('button')[j].focus({preventScroll:true})};
+const D=['OneDrive','Google Drive','Dropbox','Internxt Drive','Este móvil'];
+grupo('dest',D,0,i=>{$('ruta').textContent=D[i]+' / WhatsApp por chats';$('nota').textContent='';carpetas(-1,6)});
+carpetas(-1,6);
+
+// Plumier: código y árbol. Marcas: b etiqueta o palabra clave, e atributo, u texto
+const F=[['receta.html',['<<b>article</b>>','  <<b>h1</b>>Pan</<b>h1</b>>','  <<b>ul</b> <e>class</e>=<u>"lista"</u>>','    <<b>li</b>>Harina</<b>li</b>>','    <<b>li</b>>Agua</<b>li</b>>','    <<b>li</b>>Sal</<b>li</b>>','  </<b>ul</b>>','</<b>article</b>>'],[['article',0,0],['h1',1,1],['ul.lista',1,2],['li',2,3],['li',2,4],['li',2,5]]],
+['horno.py',['<b>def</b> <e>calentar</e>(grados):','    <b>return</b> grados + <u>20</u>','','<b>class</b> <e>Horno</e>:','    <b>def</b> <e>abrir</e>(self):','        self.luz = <u>True</u>','    <b>def</b> <e>cerrar</e>(self):','        self.luz = <u>False</u>'],[['calentar()',0,0],['Horno',0,3],['abrir()',1,4],['cerrar()',1,6]]],
+['pan.json',['{','  <e>"nombre"</e>: <u>"Pan"</u>,','  <e>"minutos"</e>: <u>45</u>,','  <e>"pasos"</e>: [','    <u>"amasar"</u>,','    <u>"hornear"</u>','  ]','}'],[['nombre',0,1],['minutos',0,2],['pasos',0,3],['0',1,4],['1',1,5]]]];
+const pinta=l=>l.replace(/<(?!\/?[beu]>)/g,'&lt;').replace(/<(\/?)e>/g,'<$1em>');
+const abre=i=>{const [n,L,A]=F[i];$('arch').textContent=n;$('cod').innerHTML=L.map((l,j)=>`<span class="w" style="--i:${j}"><i>${j+1}</i>  ${pinta(l)}</span>`).join('');
+ $('arb').innerHTML=A.map(([t,p,l])=>`<button type="button" data-l="${l}" aria-pressed="false" style="padding-left:${8+p*16}px">${t}</button>`).join('');marca(A[2][2])};
+const marca=l=>{[...$('cod').children].forEach((x,j)=>x.classList.toggle('on',j===l));$('arb').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l))};
+$('arb').onclick=e=>{const b=e.target.closest('button');if(b)marca(+b.dataset.l)};
+grupo('leng',['HTML','Python','JSON'],0,abre);abre(0);
+
+// KaDendron: la lluvia retrasa el riego de la planta de exterior
+const K={r:'#1f6f78',a:'#e8662e',p:'#d99310'},hechas=new Set();let dia=15,agua=0;
+const toca=d=>{const t=[];if(d%4===2)t.push(['r','Regar el helecho del salón']);
+ if(d<=15?d%3===0&&d<15:d>=[16,18,21][agua]&&(d-[16,18,21][agua])%3===0)t.push(['r','Regar la hortensia del patio']);
+ if(d===8)t.push(['a','Abonar el rododendro']);if(d===15)t.push(['p','Podar el rosal'],['a','Abonar la hortensia del patio']);return t};
+const tareas=()=>{const t=toca(dia);$('tar').innerHTML=(t.length?t.map(([k,x])=>{const c=dia+x,o=hechas.has(c);return `<li class="${o?'ok':''}" style="--c:${K[k]}"><i></i><span>${x}</span><button type="button" data-c="${c}" aria-pressed="${o}" aria-label="Hecho: ${x}">Hecho</button></li>`}).join(''):`<li class="na">Nada que hacer el día ${dia}.</li>`)};
+const mes=()=>{$('mes').innerHTML=['L','M','X','J','V','S','D'].map(d=>`<span class="d">${d}</span>`).join('')+'<span class="v"></span>'.repeat(3)+Array.from({length:30},(_,i)=>{const t=toca(i+1);return `<button type="button" data-d="${i+1}" aria-pressed="${i+1===dia}" aria-label="${i+1} de abril, ${t.length} ${t.length===1?'cuidado':'cuidados'}">${i+1}<em>${t.map(x=>`<i style="--c:${K[x[0]]}"></i>`).join('')}</em></button>`}).join('');tareas()};
+$('mes').onclick=e=>{const b=e.target.closest('button');if(!b)return;dia=+b.dataset.d;$('mes').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));tareas()};
+$('tar').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;hechas.has(c)?hechas.delete(c):hechas.add(c);const n=[...$('tar').querySelectorAll('button')].indexOf(b);tareas();$('tar').querySelectorAll('button')[n].focus({preventScroll:true})};
+grupo('llu',['No llueve','5 mm','20 mm'],0,i=>{agua=i;dia=[16,18,21][i];mes()});mes();
+
+// TeMarco: pase de fotos con la hora real
+const E=['<path d="M0 0H160V90H0Z" fill="#ee7440"/><circle cx="112" cy="40" r="17" fill="#f2b705"/><path d="M0 62 44 20 92 62Z" fill="#3b2a2a"/><path d="M60 62 98 36 132 62Z" fill="#6b3a33"/><path d="M0 62H160V90H0Z" fill="#0f6270"/><path d="M98 62h28l10 28H84Z" fill="#f2b705" opacity=".55"/>',
+'<path d="M0 0H160V90H0Z" fill="#1d2b57"/><circle cx="38" cy="24" r="11" fill="#eee6d5"/><circle cx="43" cy="21" r="10" fill="#1d2b57"/><g fill="#eee6d5"><circle cx="80" cy="16" r="1"/><circle cx="104" cy="28" r="1"/><circle cx="140" cy="12" r="1"/><circle cx="66" cy="34" r="1"/></g><path d="M0 90V66Q40 44 80 62T160 52V90Z" fill="#0f6270"/><path d="M0 90V78Q50 60 100 76T160 72V90Z" fill="#0a3a44"/><path d="M98 48h22v18H98Z" fill="#d9261c"/><path d="M94 49 109 36 124 49Z" fill="#151515"/><path d="M105 54h8v12h-8Z" fill="#f2b705"/>',
+'<path d="M0 0H160V90H0Z" fill="#8fc3cf"/><circle cx="132" cy="20" r="11" fill="#f2b705"/><path d="M0 58H160V90H0Z" fill="#1f6f78"/><path d="M0 78Q40 70 80 78T160 78V90H0Z" fill="#eee6d5"/><path d="M62 62H112L102 72H72Z" fill="#d9261c"/><path d="M85 14V60H64Z" fill="#fff"/><path d="M88 22 110 60H88Z" fill="#f2b705"/>'];
+const tv=$('tv'),rel=$('reloj');rel.insertAdjacentHTML('beforebegin',E.map(x=>`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${x}</svg>`).join(''));
+const F2=[...tv.children].filter(x=>x!==rel);let f=0,anda=!calma.matches,visto=false;
+const sig=()=>{const a=F2[f];f=(f+1)%F2.length;F2.forEach(x=>x.classList.remove('sale'));a.classList.replace('ve','sale');F2[f].classList.add('ve')};
+const hora=()=>{const d=new Date(),l=d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});rel.innerHTML=d.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})+`<small>${l[0].toUpperCase()+l.slice(1)}</small>`};
+const play=()=>{$('tvplay').textContent=anda?'Pausar':'Reproducir'};
+hora();setInterval(hora,5000);play();$('tvplay').removeAttribute('aria-pressed');
+setInterval(()=>{if(anda&&visto&&!document.hidden)sig()},4000);
+const mira=new IntersectionObserver(e=>{visto=e[0].isIntersecting});mira.observe(tv);
+$('tvplay').onclick=()=>{anda=!anda;play()};$('tvsig').onclick=sig;
+$('tvdes').onclick=e=>{e.currentTarget.setAttribute('aria-pressed',tv.classList.toggle('des'))};
+$('tvrel').onclick=e=>{rel.hidden=!rel.hidden;e.currentTarget.setAttribute('aria-pressed',!rel.hidden)};
+
+// Pasar página: cada hoja sube recta desde abajo y se posa sobre la anterior, que se queda quieta; de las ya leídas asoma el canto
+{const P=[...document.querySelectorAll('.pag')],cab=document.querySelector('header');
+let Y=[],V=0,K=0,raf=0,antes=scrollY,sent=1,dedo=false,tab=false,reloj=0;
+P.forEach((p,i)=>{p.style.zIndex=i+1;p.style.setProperty('--n',i)});
+const M=P.slice(1).map((_,i)=>{const c=document.createElement('i');c.style.cssText=`top:calc(${i}*var(--e));opacity:0;background:var(--${['crema','sol','mar','teja','azul'][i]})`;return $('monton').appendChild(c)});
+const activa=()=>R.classList.contains('pasa');
+const mide=()=>{K=cab.offsetHeight;R.style.setProperty('--cab',K+'px');P.forEach(p=>p.style.setProperty('--h',p.offsetHeight+'px'));
+ Y=[K,...secs.map(x=>x.getBoundingClientRect().top+scrollY)];V=innerHeight-K;pide()};
+const giro=i=>i<P.length-1?Math.max(0,Math.min(1,(scrollY+innerHeight-Y[i+1])/V)):0;
+const pinta=()=>{raf=0;M.forEach((c,i)=>c.style.opacity=Math.max(0,(giro(i)-.9)*10))};
+const pide=()=>{raf||=requestAnimationFrame(pinta)};
+// Al soltar a medio camino, la hoja termina de pasar en el sentido en que iba
+const remata=()=>{if(!activa()||dedo)return;const i=P.findIndex((_,i)=>{const t=giro(i);return t>.002&&t<.998});if(i<0)return;const t=giro(i),va=!(tab&&P[i].contains(document.activeElement))&&(sent>0?t>.06:t>.94);scrollTo({top:Y[i+1]-(va?K:innerHeight),behavior:'smooth'})};
+const luego=()=>{clearTimeout(reloj);reloj=setTimeout(remata,170)};
+addEventListener('scroll',()=>{if(scrollY!==antes)sent=scrollY>antes?1:-1;antes=scrollY;pide();luego()},{passive:true});
+addEventListener('touchstart',()=>{dedo=true},{passive:true});for(const e of['touchend','touchcancel'])addEventListener(e,x=>{dedo=x.touches.length>0;luego()},{passive:true});
+addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')dedo=true});for(const e of['pointerup','pointercancel','blur'])addEventListener(e,x=>{if(x.pointerType==='mouse'||e==='blur'){dedo=false;luego()}});
+addEventListener('keydown',e=>{tab=e.key==='Tab'});for(const e of['wheel','touchstart','pointerdown'])addEventListener(e,()=>{tab=false},{passive:true});
+// Con el teclado, la página del elemento enfocado pasa a primer plano
+document.addEventListener('focusin',e=>{if(!activa())return;const i=P.findIndex(p=>p.contains(e.target));if(i<0||(giro(i)<.002&&(!i||giro(i-1)>.998)))return;
+ const y=e.target.getBoundingClientRect().top-P[i].getBoundingClientRect().top;scrollTo({top:Math.max(Y[i]-K,Math.min(Y[i]+y-innerHeight/2,Y[i]+P[i].offsetHeight-innerHeight)),behavior:'smooth'})});
+const modo=()=>{R.classList.toggle('pasa',!calma.matches&&!R.classList.contains('quieto'));mide()};
+modo();const ro=new ResizeObserver(mide);P.forEach(p=>ro.observe(p));ro.observe(cab);addEventListener('resize',mide);calma.addEventListener('change',modo);$('pausa').addEventListener('click',modo)}
+}</script></body></html>
