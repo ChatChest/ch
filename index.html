@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <title>Portada de CH</title>
 <meta name="claude:search" content="Portada web interactiva de CH con sus cuatro aplicaciones: ChatChest, que ordena las fotos de WhatsApp por chats; Plumier, editor de texto y código; KaDendron, calendario de cuidado de plantas; y TeMarco, marco de fotos para televisores LG. Explica qué hace cada una, qué pasa con los datos y enlaza a sus páginas. Estilo Bauhaus, con dibujos geométricos animados y pequeñas demostraciones que se pueden tocar, en crema, amarillo, verde azulado, naranja y azul.">
-<meta name="description" content="CH hace cuatro aplicaciones: ChatChest, Plumier y KaDendron para Android, y TeMarco para televisores LG.">
+<meta name="description" content="Desarrollo de aplicaciones para Android y televisores LG con webOS: ChatChest, Plumier, KaDendron y TeMarco.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="icono-ch.svg">
 <style>
@@ -17,7 +17,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Jost,"Century Gothic",Futura,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
 h1,h2,h3{font-weight:700;line-height:1.08;text-wrap:balance}
-h1{font-size:clamp(32px,5vw,52px);max-width:17ch}h2{font-size:clamp(34px,5vw,50px)}h3{font-size:22px}
+h1{font-size:clamp(32px,5vw,52px);max-width:22ch}h2{font-size:clamp(34px,5vw,50px)}h3{font-size:22px}
 a{color:inherit;text-underline-offset:4px}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
@@ -112,7 +112,8 @@ pre{padding-inline:18px}pre span.w{animation:tec .5s steps(18) backwards;animati
 :root{--e:9px}@media(max-width:700px){:root{--e:6px}}
 #monton{display:none;position:fixed;left:0;right:0;top:var(--cab);z-index:14;pointer-events:none}#monton i{position:absolute;left:0;right:0;height:var(--e);box-shadow:inset 0 -1px #0004,0 2px 5px #0003}
 
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#pausa{display:none}}
+@media(prefers-reduced-motion:reduce){html:not(.anima){scroll-behavior:auto}html:not(.anima) *,html:not(.anima) *::before,html:not(.anima) *::after{animation:none!important;transition:none!important}html:not(.anima) #pausa{background:var(--negro);border-color:var(--negro);color:#fff}}
+@media(prefers-reduced-motion:reduce) and (max-width:700px){.port .trio{grid-template-rows:auto 1fr 1fr}#pausa{order:-1;min-height:48px}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cal" overflow="visible" style="overflow:visible" viewBox="0 0 100 100"><path d="M18 40V34A12 12 0 0 1 30 22H60A12 12 0 0 1 72 34V40ZM18 44H72V80H18Z" fill="#3b2a2a"/><path d="M33 15V29M57 15V29" stroke="var(--f)" stroke-width="9"/><path d="M33 15V28M57 15V28" stroke="#3b2a2a" stroke-width="4.5" stroke-linecap="round"/><g fill="#f6e7c8"><circle cx="28" cy="54" r="3"/><circle cx="40" cy="54" r="3"/><circle cx="28" cy="66" r="3"/></g><path d="M38 92C34 58 58 36 92 36C94 70 72 94 38 92Z" fill="#f6e7c8"/><path d="M42 88C39 61 60 40 88 40Z" fill="#1f6f78"/><path d="M42 88C70 90 90 69 88 40Z" fill="#f2a93b"/><path d="M42 88C64 85 85 64 88 40Z" fill="#e8662e"/><path d="M30 100 88 40" stroke="#f6e7c8" stroke-width="3"/></symbol></svg>
 
@@ -120,8 +121,8 @@ pre{padding-inline:18px}pre span.w{animation:tec .5s steps(18) backwards;animati
 <nav aria-label="Secciones"><a href="#chatchest">ChatChest</a><a href="#plumier">Plumier</a><a href="#kadendron">KaDendron</a><a href="#temarco">TeMarco</a><a href="#datos">Tus datos</a></nav></div></header>
 
 <main id="inicio">
-<div class="pag port"><div class="in lead"><h1>CH hace cuatro aplicaciones</h1>
-<p>Tres son para Android: ordenan las fotos de tus chats, editan textos y código, y te dicen qué planta toca regar hoy. La cuarta convierte un televisor LG en un marco de fotos.</p></div>
+<div class="pag port"><div class="in lead"><h1>Desarrollo de aplicaciones para Android y televisores LG con webOS</h1>
+<p>Ordena las fotos de tus chats, edita textos y código, te dice qué planta toca regar o tratar hoy, y convierte un televisor LG en un marco de fotos.</p></div>
 <div class="trio">
 <a href="#chatchest" style="background:#f6e7c8"><b>ChatChest</b><svg viewBox="60 0 420 572" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g transform="translate(-10 60) scale(1.500)"><path class="f1" d="M120 0h34v34h-34z" fill="#1f6f78"/><path class="f2" d="M170 0h34v34h-34z" fill="#e8662e"/><path class="f3" d="M220 0h34v34h-34z" fill="#1d4a96"/></g><path d="M104 460V172A76 76 0 0 1 180 96H480V460Z" fill="#3b2a2a"/><path d="M90 177H480V195H90Z" fill="#f6e7c8"/><g transform="translate(178 262) scale(1.25) translate(-186 -229.5)"><circle cx="186" cy="210" r="25" fill="#f6e7c8"/><path d="M178 224H194L201 274H171Z" fill="#f6e7c8"/></g><g transform="translate(0 0)"><g class="ola o1"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#f2a93b"/></g></g><g transform="translate(48 48)"><g class="ola o2"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#e8662e"/></g></g><g transform="translate(96 96)"><g class="ola o3"><path d="M476-120V-70.2A120 120 0 0 0 410 150A150 150 0 0 0 236 344A190 190 0 0 0-10 470H-120V720H720V-120Z" fill="#1f6f78"/></g></g></svg></a>
 <a href="#plumier" style="background:var(--mar)"><b>Plumier</b><svg viewBox="60 -60 420 572" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M84 416V172A76 76 0 0 1 160 96H560V416Z" fill="#3b2a2a"/><g class="lap l1"><path d="M124 170 186 140V200Z" fill="#f6e7c8"/><path d="M124 170 148 158.400V181.600Z" fill="#f2a93b"/><path d="M186 140H560V200H186Z" fill="#f2a93b"/></g><g class="lap l2"><path d="M204 256 266 226V286Z" fill="#f6e7c8"/><path d="M204 256 228 244.400V267.600Z" fill="#e8662e"/><path d="M266 226H560V286H266Z" fill="#e8662e"/></g><g class="lap l3"><path d="M124 342 186 312V372Z" fill="#f6e7c8"/><path d="M124 342 148 330.400V353.600Z" fill="#1f6f78"/><path d="M186 312H560V372H186Z" fill="#1f6f78"/></g></svg></a>
@@ -193,7 +194,11 @@ const secs=[...document.querySelectorAll('.anc')],nav=[...document.querySelector
 const avance=()=>{const m=R.scrollHeight-innerHeight;R.style.setProperty('--av',m>0?Math.min(1,scrollY/m):0);
  const a=secs.filter(x=>x.getBoundingClientRect().top<innerHeight*.4).pop();nav.forEach(n=>{if(a&&n.hash==='#'+a.id)n.setAttribute('aria-current','true');else n.removeAttribute('aria-current')})};
 addEventListener('scroll',avance,{passive:true});addEventListener('resize',avance);avance();
-$('pausa').onclick=e=>{const q=R.classList.toggle('quieto');e.currentTarget.textContent=q?'Reanudar':'Pausar';e.currentTarget.setAttribute('aria-pressed',q)};
+// Si el dispositivo pide menos movimiento, la página empieza quieta y el botón permite activarlo
+const quieta=()=>calma.matches&&!R.classList.contains('anima')||R.classList.contains('quieto');
+const rotulo=()=>{const q=R.classList.contains('quieto');$('pausa').textContent=q?'Reanudar':quieta()?'Activar animaciones':'Pausar';$('pausa').setAttribute('aria-pressed',q)};
+$('pausa').onclick=()=>{if(calma.matches&&!R.classList.contains('anima')){R.classList.add('anima');R.classList.remove('quieto');if(!anda)$('tvplay').click()}else R.classList.toggle('quieto');rotulo()};
+calma.addEventListener('change',rotulo);rotulo();
 
 // ChatChest: carpetas por chat
 const C=['#1f4e9c','#d9261c','#f2b705','#0f6270','#151515','#ee7440'];
@@ -265,6 +270,6 @@ addEventListener('keydown',e=>{tab=e.key==='Tab'});for(const e of['wheel','touch
 // Con el teclado, la página del elemento enfocado pasa a primer plano
 document.addEventListener('focusin',e=>{if(!activa())return;const i=P.findIndex(p=>p.contains(e.target));if(i<0||(giro(i)<.002&&(!i||giro(i-1)>.998)))return;
  const y=e.target.getBoundingClientRect().top-P[i].getBoundingClientRect().top;scrollTo({top:Math.max(Y[i]-K,Math.min(Y[i]+y-innerHeight/2,Y[i]+P[i].offsetHeight-innerHeight)),behavior:'smooth'})});
-const modo=()=>{R.classList.toggle('pasa',!calma.matches&&!R.classList.contains('quieto'));mide()};
+const modo=()=>{R.classList.toggle('pasa',!quieta());mide()};
 modo();const ro=new ResizeObserver(mide);P.forEach(p=>ro.observe(p));ro.observe(cab);addEventListener('resize',mide);calma.addEventListener('change',modo);$('pausa').addEventListener('click',modo)}
 }</script></body></html>
